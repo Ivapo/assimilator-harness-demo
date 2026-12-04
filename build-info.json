@@ -1,0 +1,19 @@
+{
+  "commits": [
+    {
+      "sha": "78afc4b",
+      "subject": "Specs: long jobs' first phase shipped",
+      "date": "2026-12-04"
+    },
+    {
+      "sha": "d8be86c",
+      "subject": "Docs: the rules and the architecture follow the long-job frame",
+      "date": "2026-12-04"
+    },
+    {
+      "sha": "085888b",
+      "subject": "Live gates: the imports' engine gates on the long-job frame, recorded",
+      "date": "2026-12-04"
+    }
+  ]
+}
