@@ -1,0 +1,19 @@
+{
+  "commits": [
+    {
+      "sha": "d5c1d4b",
+      "subject": "Rules and docs: fast checks recorded, and shipped",
+      "date": "2026-12-12"
+    },
+    {
+      "sha": "f55d518",
+      "subject": "Tests: the suites in parallel and under deadlines, chosen by the change's risk",
+      "date": "2026-12-12"
+    },
+    {
+      "sha": "1977326",
+      "subject": "Tests: the set-up card's words in one snapshot, its helper lines in golden files, the fixtures by one command",
+      "date": "2026-12-11"
+    }
+  ]
+}
