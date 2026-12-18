@@ -1,0 +1,19 @@
+{
+  "commits": [
+    {
+      "sha": "de8594c",
+      "subject": "Spec: verify an imported network in Assimilator, shipped",
+      "date": "2026-12-18"
+    },
+    {
+      "sha": "def9309",
+      "subject": "Page: the Details' heading for what the import filled in, at its size",
+      "date": "2026-12-18"
+    },
+    {
+      "sha": "b26b932",
+      "subject": "Rules and docs: verify an imported network in Assimilator",
+      "date": "2026-12-18"
+    }
+  ]
+}
