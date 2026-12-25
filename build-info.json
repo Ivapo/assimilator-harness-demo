@@ -1,0 +1,19 @@
+{
+  "commits": [
+    {
+      "sha": "5a5d6e6",
+      "subject": "Specs: the two phases of the simulator's move, shipped",
+      "date": "2026-12-25"
+    },
+    {
+      "sha": "fdfd96d",
+      "subject": "Docs: the rules and guides after the build",
+      "date": "2026-12-25"
+    },
+    {
+      "sha": "6da83f9",
+      "subject": "Live gates: the record of the build's checks",
+      "date": "2026-12-25"
+    }
+  ]
+}
