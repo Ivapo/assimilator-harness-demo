@@ -1,0 +1,19 @@
+{
+  "commits": [
+    {
+      "sha": "2f1c87e",
+      "subject": "Specs: how many runs a test has, and older runs asked about first, shipped",
+      "date": "2026-12-31"
+    },
+    {
+      "sha": "312f165",
+      "subject": "Specs: what the build of the number of runs found and chose",
+      "date": "2026-12-31"
+    },
+    {
+      "sha": "e87a783",
+      "subject": "Docs: the rules, the map of the harness and the README after the number of runs",
+      "date": "2026-12-31"
+    }
+  ]
+}

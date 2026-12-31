@@ -1,0 +1,917 @@
+{
+  "id": "superblock-poblenou",
+  "city": "Barcelona · Poblenou",
+  "project": "poblenou",
+  "recorded": "2026-11-18T08:40:23.596031+00:00",
+  "engine": {
+    "engine_version": "0.29.0",
+    "engine_commit": "3e8251e17da4de80fa6db9a319558dead041fd47"
+  },
+  "speed": 4,
+  "data": "Illustrative traffic. Illustrative demand: 3,369 car trips in one morning hour, written by rule to show the tools (Barcelona demo, Stage 1); not observed traffic, not a forecast of Barcelona's traffic.",
+  "order": 1,
+  "card": {
+    "by": "asm-harness card",
+    "by_hand": [
+      "name"
+    ],
+    "schema": "har-001/card/3",
+    "table": {
+      "columns": [
+        {
+          "key": "baseline",
+          "scenario": "baseline",
+          "own": true,
+          "label": "Baseline",
+          "by": "rule"
+        },
+        {
+          "key": "superblock",
+          "scenario": "superblock",
+          "own": true,
+          "label": "Superblock",
+          "by": "rule"
+        }
+      ],
+      "parts": [
+        {
+          "part": "network",
+          "kept": true,
+          "rows": [
+            {
+              "label": "Where",
+              "cells": [
+                "2 km of streets"
+              ]
+            },
+            {
+              "label": "Lanes",
+              "cells": [
+                "1 or 2",
+                "1"
+              ]
+            },
+            {
+              "label": "File",
+              "cells": [
+                "network-baseline.yaml",
+                "network-superblock.yaml"
+              ]
+            }
+          ]
+        },
+        {
+          "part": "rules",
+          "kept": true,
+          "rows": [
+            {
+              "label": "Speed limit",
+              "cells": [
+                "30 km/h",
+                "10 or 20 km/h"
+              ]
+            },
+            {
+              "label": "Traffic lights",
+              "cells": [
+                "46",
+                "42"
+              ]
+            }
+          ]
+        },
+        {
+          "part": "traffic",
+          "kept": true,
+          "rows": [
+            {
+              "label": "Car trips",
+              "cells": [
+                "3,369"
+              ]
+            }
+          ]
+        }
+      ],
+      "other": null,
+      "streets": {
+        "changed": [
+          "L139",
+          "L150",
+          "L151",
+          "L217",
+          "L218",
+          "L220",
+          "L221",
+          "L223",
+          "L229",
+          "L230",
+          "L301",
+          "L302",
+          "L303",
+          "L327"
+        ],
+        "removed": [
+          "B_SA1",
+          "B_SA2",
+          "B_SA3",
+          "B_CG1",
+          "B_CG2",
+          "B_CG3",
+          "B_CG4",
+          "B_AL1",
+          "B_AL2"
+        ],
+        "added": [
+          "L64",
+          "L65",
+          "L70",
+          "L206",
+          "L207",
+          "L216",
+          "L219",
+          "L231",
+          "L232",
+          "L233",
+          "L234",
+          "L428",
+          "L429",
+          "L430",
+          "L431",
+          "L432",
+          "L433",
+          "L434"
+        ]
+      },
+      "length": {
+        "before": 1998.8946800788672,
+        "after": 1869.5816345844348
+      }
+    },
+    "period": {
+      "trips": 3369,
+      "cars": true,
+      "hours": 1,
+      "all": true
+    },
+    "measured": "named",
+    "parts": {
+      "Carrer de Badajoz": [
+        5,
+        7
+      ],
+      "Carrer de Pallars": [
+        5,
+        10
+      ],
+      "Carrer de Tànger": [
+        3,
+        9
+      ],
+      "Carrer de la Llacuna": [
+        4,
+        7
+      ]
+    },
+    "traffic": [
+      {
+        "scenarios": [
+          "baseline",
+          "superblock"
+        ],
+        "kind": "illustrative",
+        "statement": "Illustrative demand: 3,369 car trips in one morning hour, written by rule to show the tools (Barcelona demo, Stage 1); not observed traffic, not a forecast of Barcelona's traffic.",
+        "credits": [
+          "Street network © OpenStreetMap contributors (ODbL)"
+        ],
+        "sources": [],
+        "counts": null
+      }
+    ],
+    "serious_checks": 3,
+    "shown": "changed",
+    "so_far": false,
+    "repeats": false,
+    "each": 10,
+    "one": {
+      "each": 10,
+      "confirmed": true,
+      "most": 1751.2118530152356
+    },
+    "nothing": null,
+    "stopped": null,
+    "groups": {
+      "by": "street",
+      "of": 4,
+      "each": 10,
+      "more": [
+        3,
+        3
+      ],
+      "fewer": [
+        0,
+        0
+      ],
+      "same": [
+        1,
+        1
+      ],
+      "names": {
+        "Carrer de Badajoz": {
+          "group": "more",
+          "confirmed": true
+        },
+        "Carrer de Pallars": {
+          "group": "more",
+          "confirmed": true
+        },
+        "Carrer de Tànger": {
+          "group": "same",
+          "confirmed": true
+        },
+        "Carrer de la Llacuna": {
+          "group": "more",
+          "confirmed": true
+        }
+      },
+      "links": {
+        "L100": {
+          "group": "same",
+          "confirmed": false
+        },
+        "L101": {
+          "group": "same",
+          "confirmed": false
+        },
+        "L105": {
+          "group": "same",
+          "confirmed": true
+        },
+        "L106": {
+          "group": "same",
+          "confirmed": true
+        },
+        "L118": {
+          "group": "same",
+          "confirmed": true
+        },
+        "L123": {
+          "group": "more",
+          "confirmed": true
+        },
+        "L124": {
+          "group": "same",
+          "confirmed": true
+        },
+        "L125": {
+          "group": "more",
+          "confirmed": true
+        },
+        "L126": {
+          "group": "more",
+          "confirmed": true
+        },
+        "L127": {
+          "group": "fewer",
+          "confirmed": true
+        },
+        "L128": {
+          "group": "fewer",
+          "confirmed": true
+        },
+        "L131": {
+          "group": "more",
+          "confirmed": false
+        },
+        "L133": {
+          "group": "same",
+          "confirmed": true
+        },
+        "L134": {
+          "group": "same",
+          "confirmed": true
+        },
+        "L135": {
+          "group": "same",
+          "confirmed": true
+        },
+        "L136": {
+          "group": "same",
+          "confirmed": true
+        },
+        "L139": {
+          "group": "more",
+          "confirmed": true
+        },
+        "L148": {
+          "group": "more",
+          "confirmed": true
+        },
+        "L149": {
+          "group": "more",
+          "confirmed": true
+        },
+        "L15": {
+          "group": "same",
+          "confirmed": true
+        },
+        "L150": {
+          "group": "more",
+          "confirmed": true
+        },
+        "L151": {
+          "group": "fewer",
+          "confirmed": true
+        },
+        "L152": {
+          "group": "same",
+          "confirmed": true
+        },
+        "L153": {
+          "group": "same",
+          "confirmed": true
+        },
+        "L154": {
+          "group": "fewer",
+          "confirmed": true
+        },
+        "L155": {
+          "group": "same",
+          "confirmed": true
+        },
+        "L156": {
+          "group": "same",
+          "confirmed": false
+        },
+        "L16": {
+          "group": "same",
+          "confirmed": true
+        },
+        "L162": {
+          "group": "same",
+          "confirmed": true
+        },
+        "L166": {
+          "group": "fewer",
+          "confirmed": false
+        },
+        "L167": {
+          "group": "fewer",
+          "confirmed": false
+        },
+        "L168": {
+          "group": "fewer",
+          "confirmed": false
+        },
+        "L169": {
+          "group": "more",
+          "confirmed": false
+        },
+        "L170": {
+          "group": "more",
+          "confirmed": false
+        },
+        "L171": {
+          "group": "more",
+          "confirmed": false
+        },
+        "L172": {
+          "group": "same",
+          "confirmed": true
+        },
+        "L174": {
+          "group": "fewer",
+          "confirmed": true
+        },
+        "L175": {
+          "group": "fewer",
+          "confirmed": true
+        },
+        "L176": {
+          "group": "fewer",
+          "confirmed": true
+        },
+        "L180": {
+          "group": "more",
+          "confirmed": true
+        },
+        "L208": {
+          "group": "fewer",
+          "confirmed": true
+        },
+        "L209": {
+          "group": "fewer",
+          "confirmed": true
+        },
+        "L210": {
+          "group": "fewer",
+          "confirmed": false
+        },
+        "L211": {
+          "group": "more",
+          "confirmed": true
+        },
+        "L212": {
+          "group": "more",
+          "confirmed": true
+        },
+        "L213": {
+          "group": "same",
+          "confirmed": true
+        },
+        "L214": {
+          "group": "same",
+          "confirmed": true
+        },
+        "L215": {
+          "group": "more",
+          "confirmed": true
+        },
+        "L217": {
+          "group": "fewer",
+          "confirmed": true
+        },
+        "L218": {
+          "group": "fewer",
+          "confirmed": true
+        },
+        "L220": {
+          "group": "fewer",
+          "confirmed": true
+        },
+        "L221": {
+          "group": "more",
+          "confirmed": true
+        },
+        "L222": {
+          "group": "same",
+          "confirmed": true
+        },
+        "L223": {
+          "group": "more",
+          "confirmed": true
+        },
+        "L224": {
+          "group": "same",
+          "confirmed": true
+        },
+        "L226": {
+          "group": "fewer",
+          "confirmed": true
+        },
+        "L228": {
+          "group": "fewer",
+          "confirmed": true
+        },
+        "L229": {
+          "group": "same",
+          "confirmed": true
+        },
+        "L230": {
+          "group": "more",
+          "confirmed": true
+        },
+        "L240": {
+          "group": "same",
+          "confirmed": true
+        },
+        "L241": {
+          "group": "same",
+          "confirmed": true
+        },
+        "L244": {
+          "group": "more",
+          "confirmed": true
+        },
+        "L245": {
+          "group": "more",
+          "confirmed": true
+        },
+        "L246": {
+          "group": "more",
+          "confirmed": true
+        },
+        "L248": {
+          "group": "same",
+          "confirmed": true
+        },
+        "L249": {
+          "group": "same",
+          "confirmed": true
+        },
+        "L250": {
+          "group": "more",
+          "confirmed": true
+        },
+        "L251": {
+          "group": "more",
+          "confirmed": true
+        },
+        "L252": {
+          "group": "more",
+          "confirmed": true
+        },
+        "L253": {
+          "group": "fewer",
+          "confirmed": true
+        },
+        "L254": {
+          "group": "more",
+          "confirmed": true
+        },
+        "L255": {
+          "group": "same",
+          "confirmed": true
+        },
+        "L256": {
+          "group": "same",
+          "confirmed": true
+        },
+        "L257": {
+          "group": "same",
+          "confirmed": true
+        },
+        "L260": {
+          "group": "more",
+          "confirmed": true
+        },
+        "L261": {
+          "group": "same",
+          "confirmed": true
+        },
+        "L271": {
+          "group": "fewer",
+          "confirmed": true
+        },
+        "L276": {
+          "group": "more",
+          "confirmed": true
+        },
+        "L277": {
+          "group": "more",
+          "confirmed": true
+        },
+        "L278": {
+          "group": "more",
+          "confirmed": true
+        },
+        "L279": {
+          "group": "more",
+          "confirmed": true
+        },
+        "L283": {
+          "group": "more",
+          "confirmed": true
+        },
+        "L284": {
+          "group": "more",
+          "confirmed": true
+        },
+        "L285": {
+          "group": "more",
+          "confirmed": true
+        },
+        "L292": {
+          "group": "more",
+          "confirmed": true
+        },
+        "L301": {
+          "group": "fewer",
+          "confirmed": true
+        },
+        "L302": {
+          "group": "fewer",
+          "confirmed": true
+        },
+        "L303": {
+          "group": "fewer",
+          "confirmed": false
+        },
+        "L309": {
+          "group": "same",
+          "confirmed": true
+        },
+        "L322": {
+          "group": "same",
+          "confirmed": false
+        },
+        "L327": {
+          "group": "fewer",
+          "confirmed": true
+        },
+        "L351": {
+          "group": "more",
+          "confirmed": true
+        },
+        "L356": {
+          "group": "fewer",
+          "confirmed": true
+        },
+        "L373": {
+          "group": "same",
+          "confirmed": true
+        },
+        "L374": {
+          "group": "same",
+          "confirmed": true
+        },
+        "L375": {
+          "group": "fewer",
+          "confirmed": true
+        },
+        "L386": {
+          "group": "same",
+          "confirmed": true
+        },
+        "L393": {
+          "group": "same",
+          "confirmed": true
+        },
+        "L394": {
+          "group": "more",
+          "confirmed": true
+        },
+        "L395": {
+          "group": "same",
+          "confirmed": true
+        },
+        "L410": {
+          "group": "more",
+          "confirmed": true
+        },
+        "L42": {
+          "group": "same",
+          "confirmed": true
+        },
+        "L424": {
+          "group": "more",
+          "confirmed": false
+        },
+        "L464": {
+          "group": "fewer",
+          "confirmed": true
+        },
+        "L465": {
+          "group": "more",
+          "confirmed": true
+        },
+        "L486": {
+          "group": "same",
+          "confirmed": false
+        },
+        "L487": {
+          "group": "more",
+          "confirmed": false
+        },
+        "L488": {
+          "group": "same",
+          "confirmed": false
+        },
+        "L489": {
+          "group": "same",
+          "confirmed": true
+        },
+        "L490": {
+          "group": "same",
+          "confirmed": true
+        },
+        "L491": {
+          "group": "same",
+          "confirmed": true
+        },
+        "L492": {
+          "group": "same",
+          "confirmed": true
+        },
+        "L496": {
+          "group": "same",
+          "confirmed": true
+        },
+        "L66": {
+          "group": "more",
+          "confirmed": true
+        },
+        "L71": {
+          "group": "same",
+          "confirmed": true
+        },
+        "L72": {
+          "group": "fewer",
+          "confirmed": true
+        },
+        "L73": {
+          "group": "same",
+          "confirmed": true
+        },
+        "L74": {
+          "group": "same",
+          "confirmed": true
+        },
+        "L76": {
+          "group": "more",
+          "confirmed": true
+        },
+        "L77": {
+          "group": "more",
+          "confirmed": true
+        },
+        "L83": {
+          "group": "more",
+          "confirmed": true
+        },
+        "L89": {
+          "group": "same",
+          "confirmed": true
+        },
+        "L94": {
+          "group": "more",
+          "confirmed": false
+        },
+        "L95": {
+          "group": "same",
+          "confirmed": true
+        },
+        "L97": {
+          "group": "same",
+          "confirmed": true
+        },
+        "L98": {
+          "group": "same",
+          "confirmed": true
+        },
+        "L99": {
+          "group": "more",
+          "confirmed": false
+        }
+      },
+      "tables": [
+        {
+          "set": "perimeter",
+          "rows": {
+            "Carrer de Badajoz": {
+              "group": "more",
+              "confirmed": true
+            },
+            "Carrer de Pallars": {
+              "group": "more",
+              "confirmed": true
+            },
+            "Carrer de Tànger": {
+              "group": "same",
+              "confirmed": true
+            },
+            "Carrer de la Llacuna": {
+              "group": "more",
+              "confirmed": true
+            }
+          }
+        },
+        {
+          "set": null,
+          "rows": {
+            "Carrer d'Àlaba": {
+              "group": "fewer",
+              "confirmed": true
+            },
+            "Carrer d'Àvila": {
+              "group": "more",
+              "confirmed": true
+            },
+            "Carrer de Badajoz": {
+              "group": "more",
+              "confirmed": true
+            },
+            "Carrer de Llull": {
+              "group": "fewer",
+              "confirmed": true
+            },
+            "Carrer de Pallars": {
+              "group": "more",
+              "confirmed": true
+            },
+            "Carrer de Pere IV": {
+              "group": "fewer",
+              "confirmed": true
+            },
+            "Carrer de Pujades": {
+              "group": "more",
+              "confirmed": true
+            },
+            "Carrer de Roc Boronat": {
+              "group": "more",
+              "confirmed": true
+            },
+            "Carrer de Sancho d'Avila": {
+              "group": "fewer",
+              "confirmed": true
+            },
+            "Carrer de Sancho de Ávila": {
+              "group": "fewer",
+              "confirmed": true
+            },
+            "Carrer de Tànger": {
+              "group": "same",
+              "confirmed": true
+            },
+            "Carrer de la Ciutat de Granada": {
+              "group": "more",
+              "confirmed": true
+            },
+            "Carrer de la Llacuna": {
+              "group": "same",
+              "confirmed": true
+            },
+            "Carrer dels Almogàvers": {
+              "group": "fewer",
+              "confirmed": true
+            },
+            "Passatge de Masoliver": {
+              "group": "same",
+              "confirmed": true
+            },
+            "Rambla del Poblenou": {
+              "group": "same",
+              "confirmed": true
+            }
+          }
+        }
+      ]
+    },
+    "offers": [],
+    "name": "Where the superblock's traffic goes",
+    "figure": {
+      "kind": "streets",
+      "measure": "entries",
+      "unit": "veh/hour",
+      "of": "streets",
+      "each": 0.9875,
+      "k": 4,
+      "rows": [
+        {
+          "name": "Carrer de Pallars",
+          "sections": 5,
+          "group": "more",
+          "confirmed": true,
+          "baseline": 290.94,
+          "treatment": 571.6800000000001,
+          "difference": 280.74,
+          "lower": 265.96502816048434,
+          "upper": 295.5149718395157,
+          "percent": 96.49412249948443,
+          "clear": true
+        },
+        {
+          "name": "Carrer de la Llacuna",
+          "sections": 4,
+          "group": "more",
+          "confirmed": true,
+          "baseline": 536.15,
+          "treatment": 562.175,
+          "difference": 26.025,
+          "lower": 24.59350980228931,
+          "upper": 27.456490197710686,
+          "percent": 4.8540520376760234,
+          "clear": true
+        },
+        {
+          "name": "Carrer de Badajoz",
+          "sections": 5,
+          "group": "more",
+          "confirmed": true,
+          "baseline": 421.42,
+          "treatment": 447.12,
+          "difference": 25.700000000000003,
+          "lower": 23.53621617494559,
+          "upper": 27.863783825054412,
+          "percent": 6.098429120592284,
+          "clear": true
+        },
+        {
+          "name": "Carrer de Tànger",
+          "sections": 3,
+          "group": "same",
+          "confirmed": true,
+          "baseline": 511.4,
+          "treatment": 532.6999999999999,
+          "difference": 21.299999999999997,
+          "lower": 20.636009927754188,
+          "upper": 21.96399007224581,
+          "percent": 4.16503715291357,
+          "clear": true
+        }
+      ]
+    },
+    "street_list": null,
+    "warnings": []
+  },
+  "files": {
+    "events.jsonl.gz": {
+      "sha256": "bc7c79130d0ae351e9cddd112c63eefbacc43d7e322ce992932eb53bb4837985",
+      "bytes": 28212
+    },
+    "README.md": {
+      "sha256": "a39fdceaad62f59ef9f44c0ea0cd5737eee1ea7c174c75ea171768b326883359",
+      "bytes": 824
+    }
+  }
+}
